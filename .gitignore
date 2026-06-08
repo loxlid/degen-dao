@@ -1,0 +1,16 @@
+# deps
+node_modules/
+# builds
+out/
+cache/
+artifacts/
+broadcast/
+dist/
+# foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+# env & logs
+.env
+*.log
+.DS_Store
